@@ -1,0 +1,11 @@
+# Rust-related files and directories to ignore
+target/
+Cargo.lock
+
+# Python-related directories to ignore
+__pycache__/
+.venv/
+
+# Advent of Code input files to ignore
+input.txt
+example*.txt
